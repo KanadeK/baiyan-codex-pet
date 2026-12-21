@@ -65,4 +65,4 @@ uv pip install --python .venv\Scripts\python.exe -r requirements-dev.txt
 
 ## License
 
-代码、文档和本仓库原创宠物素材采用 [MIT License](LICENSE) 发布；详见 [NOTICE.md](NOTICE.md)。
+代码、文档和本仓库原创宠物素材采用 [MITNC-1.0](LICENSE) 发布；详见 [NOTICE.md](NOTICE.md)。

@@ -12,4 +12,4 @@ This is an unofficial, non-commercial Codex Desktop pet package. It is not endor
 
 ## License scope
 
-The MIT License applies to original code, documentation, generated pose board, derived spritesheet, and previews in this repository. It does not grant rights to names, trademarks, or assets that may be owned by a third party outside this project. Please open an issue with a primary source for any attribution, correction, or removal request.
+The MITNC-1.0 License applies to original code, documentation, generated pose board, derived spritesheet, and previews in this repository. It does not grant rights to names, trademarks, or assets that may be owned by a third party outside this project. Please open an issue with a primary source for any attribution, correction, or removal request.
